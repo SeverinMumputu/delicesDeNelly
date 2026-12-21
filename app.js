@@ -12,7 +12,7 @@ const products = [
     categoryLabel: "Plat congolais",
     description: "Une proposition de plat généreux aux saveurs du pays.",
     price: null,
-    image: "https://tb-static.uber.com/prod/image-proc/processed_images/08595ab6f4840f08c4a4eac4c083d4cc/0e8f477e8f858732b95bd74b5e07a538.jpeg",
+    image: "poulet.jpg",
     alt: "Assortiment de plats cuisinés d'inspiration congolaise"
   },
   {
@@ -22,7 +22,7 @@ const products = [
     categoryLabel: "Plat congolais",
     description: "Une suggestion de spécialité à partager.",
     price: null,
-    image: "https://rs-menus-api.roocdn.com/images/0d3aee69-c221-4ad0-894c-238c92f76b05/image.jpeg?fit=crop&height=630&width=1200",
+    image: "poisson.jpg",
     alt: "Poisson grillé accompagné de garnitures"
   },
   {
@@ -32,7 +32,7 @@ const products = [
     categoryLabel: "Plat congolais",
     description: "Une idée de recette traditionnelle à retrouver à la carte.",
     price: null,
-    image: "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+    image: "pondu.webp",
     alt: "Plat cuisiné avec des légumes et des accompagnements"
   },
   {
@@ -42,7 +42,7 @@ const products = [
     categoryLabel: "Samoussa",
     description: "Une farce savoureuse dans une enveloppe croustillante.",
     price: null,
-    image: "https://naantandoori.net/assets/images/menu/Starters/Chicken%20Samosa.png",
+    image: "samoussa_viande.jpg",
     alt: "Samoussas dorés et croustillants"
   },
   {
@@ -52,18 +52,8 @@ const products = [
     categoryLabel: "Samoussa",
     description: "Une déclinaison marine, délicate et gourmande.",
     price: null,
-    image: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=85",
+    image: "samoussa_poisson.jpg",
     alt: "Petit chausson croustillant garni"
-  },
-  {
-    id: "samoussa-poulet",
-    name: "Samoussa au poulet",
-    category: "samoussas",
-    categoryLabel: "Samoussa",
-    description: "Une valeur sûre pour vos pauses gourmandes.",
-    price: null,
-    image: "https://naantandoori.net/assets/images/menu/Starters/Chicken%20Samosa.png",
-    alt: "Samoussas au poulet"
   },
   {
     id: "gateaux-assortis",
@@ -72,7 +62,7 @@ const products = [
     categoryLabel: "Pâtisserie",
     description: "De petites douceurs à présenter et à partager.",
     price: null,
-    image: "https://www.kff.co.uk/images_products/HD_15499_3838b375fde7ee2328af43b23996d3f6.jpg",
+    image: "petites_sucreries.jpg",
     alt: "Assortiment de petits gâteaux décorés"
   },
   {
